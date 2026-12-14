@@ -1,23 +1,33 @@
+# 你好，我是周涵（han949）
 
-# Hello World! 👋
+我关注地理信息科学、生态遥感和 WebGIS。我的研究主要围绕红树林展开：一方面用卫星影像绘制红树林分布，另一方面探索如何用点云和遥感数据描述红树林的三维结构。我也会做一些交互式地图，把空间数据做成可以浏览、查询和管理的应用。
 
-I'm a Geographic Information Science (GIS) student passionate about WebGIS development. Currently diving into the world of **Java**, **JavaScript**, and other exciting tech to build interactive and impactful geospatial applications.
+## 我在研究什么
 
-## 🌍 About Me
-- 🔭 Studying Geographic Information Science and exploring the intersection of GIS and web technologies.
-- 🌱 Learning **WebGIS development** with a focus on creating dynamic, user-friendly mapping solutions.
-- 👯 Eager to connect with like-minded friends on GitHub to collaborate on GIS-related projects and grow together.
-- 💼 Passionate about business and enjoy diving into the world of **stock trading** in my free time.
-- ⚡ Fun fact: I love combining my analytical GIS skills with my interest in markets to analyze spatial economic trends!
+### 红树林遥感制图
 
-## 🤝 Let's Collaborate
-I'm looking to team up on **WebGIS projects** or any innovative ideas that blend geospatial data with web tech. Whether it's building interactive maps, visualizing spatial data, or exploring new GIS tools, I'm all in!
+我关心的是，参考样本有限时，怎样用卫星影像绘制大范围的红树林分布图。除了影像和模型，我也关注样本在不同海岸区域的分布、标签的来源，以及模型换到其他区域后表现如何。
 
-## 📫 Get in Touch
-- Feel free to reach out via [GitHub Issues](https://github.com/han949) or connect with me on other platforms (TBD).
-- Open to discussions about GIS, web development, or even stock market trends!
+我尤其关注潮滩边缘和狭窄红树林带。这些地方往往难以判读，也适合用来检查地图在哪些地段容易漏绘，以及不同制图产品的差异出现在什么地方。
 
-## 💡 Seeking Advice
-As a GIS student, I'm always looking for tips on how to level up my **WebGIS development skills**. If you have resources, project ideas, or learning paths to share, I'd love to hear them!
+### 红树林三维结构
 
-Let's map the world together! 🌐
+我想进一步了解红树林内部的空间结构，例如冠层高度怎样变化、林下有哪些可观测的结构，以及这些特征在不同地点之间是否可比。
+
+我正在探索的一个问题是，能否从点云中区分林下活体幼树与成株的支柱根。如果能够在同一地点用现场观测验证这种区分，就有机会用三维数据辅助调查红树林的自然更新。
+
+## 公开项目
+
+| 项目 | 简介 |
+|---|---|
+| [RSEI](https://github.com/han949/RSEI) | 用 Google Earth Engine 和 Landsat 8/9 计算遥感生态指数。仓库包含 JavaScript 示例，并说明如何综合绿度、湿度、热度和干度，以及如何处理第一主成分的正负方向。 |
+| [公交站点与线路管理系统](https://github.com/han949/Urban-public-transportation-management-system) | 基于 OpenLayers、Express 和 PostgreSQL 的公交地图应用。支持查询和维护站点、线路，以及两者的关联关系。 |
+| [旅游景点查询系统](https://github.com/han949/Tourist-Attractions-Query-System) | 一个交互式旅游地图，支持搜索景点、点击查看详情和添加景点标记。仓库里也放了系统设计文档。 |
+
+## 常用工具
+
+- **遥感与地理空间分析** · Python、Google Earth Engine、Landsat
+- **地图开发** · JavaScript、OpenLayers、Vite
+- **后端与数据管理** · Node.js、Express、PostgreSQL
+
+如果你也在做红树林遥感、海岸带空间分析或 WebGIS，欢迎交流。公开项目的使用问题和改进建议，也可以在对应仓库的 Issues 里讨论。
